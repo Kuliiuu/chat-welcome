@@ -13,7 +13,7 @@
 <p><strong>Client</strong>: Only affects you and every world you join. If you join a server without this mod, your own welcome message will be displayed.</p>
 <p><strong>Server</strong>: When this mod is installed on the server, you can configure a welcome message that will be displayed to everyone who joins. The message will be displayed even if players have the mod disabled on their clients. When the mod is disabled on the server, each player's own welcome message will be displayed.</p>
 <img width="480" height="270" alt="How the welcome message looks in chat" src="https://github.com/Kuliiuu/chat-welcome/blob/main/images/showcase.png?raw=true"/>
-<img width="480" height="270" alt="Configuration file of the mod" src="https://github.com/Kuliiuu/chat-welcome/blob/main/images/config.png?raw=true"/>
+<img width="800" height="350" alt="Configuration file of the mod" src="https://github.com/Kuliiuu/chat-welcome/blob/main/images/config.png?raw=true"/>
 </div>
 
 <div align="center"><h2>Issues</h2>
