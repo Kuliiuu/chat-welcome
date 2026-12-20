@@ -3,10 +3,6 @@
 </div>
 
 <div align="center">
- <p><strong>Minecraft Forge 1.7.10</strong></p>
-</div>
-
-<div align="center">
 <p>Chat Welcome is a simple 1.7.10 Forge mod that lets you easily create simple chat welcome messages upon joining a world. You can enable or disable the functionality and change the message in the mod's config. This mod also supports Minecraft's text formatting! (Use & instead of §)</p>
 <h3>Feel free to use in modpacks!</h3>
 <p>It can be used on client or server. The difference:</p>
